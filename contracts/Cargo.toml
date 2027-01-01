@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["baseline", "candidate"]
+members = ["baseline", "candidate", "token-baseline", "token-candidate"]
 
 [workspace.package]
 edition = "2021"

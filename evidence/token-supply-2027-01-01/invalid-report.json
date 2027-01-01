@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "verdict": "UNKNOWN",
+  "exitCode": 2,
+  "scope": "Declared contract-footprint contention estimate; not validator scheduling, throughput or measured performance.",
+  "reasons": [
+    "Failed simulation or required restoration: baseline/insufficient-transfer"
+  ]
+}

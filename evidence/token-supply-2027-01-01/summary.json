@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "completedAt": "2027-01-01T13:44:51.062Z",
+  "baselineConflicts": 7,
+  "candidateConflicts": 3,
+  "possiblePairs": 10,
+  "forwardVerdict": "PASS",
+  "reverseVerdict": "BLOCKED",
+  "overlapConflictsBoth": 1,
+  "invalidVerdict": "UNKNOWN",
+  "committedEquivalentCalls": 13,
+  "transactionCount": 30,
+  "snapshots": 8,
+  "initialSupply": "300",
+  "finalSupply": "308",
+  "finalBalances": [
+    "95",
+    "55",
+    "73",
+    "47",
+    "21",
+    "17"
+  ]
+}

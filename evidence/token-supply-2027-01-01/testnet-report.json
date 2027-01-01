@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "verdict": "PASS",
+  "exitCode": 0,
+  "scope": "Declared contract-footprint contention estimate; not validator scheduling, throughput or measured performance.",
+  "reasons": [],
+  "baseline": {
+    "callCount": 5,
+    "possiblePairs": 10,
+    "conflictCount": 7,
+    "conflictRatio": 0.7,
+    "pairs": [
+      {
+        "calls": [
+          "transfer-1-2",
+          "mint-5"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "transfer-1-2",
+          "burn-6"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "transfer-3-4",
+          "mint-5"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "transfer-3-4",
+          "burn-6"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "mint-5",
+          "burn-6"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "mint-5",
+          "supply"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "burn-6",
+          "supply"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      }
+    ],
+    "hotKeys": [
+      {
+        "key": "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ==",
+        "readers": [
+          "transfer-1-2",
+          "transfer-3-4",
+          "supply"
+        ],
+        "writers": [
+          "mint-5",
+          "burn-6"
+        ],
+        "conflictPairs": 7,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAABAAAADwAAAAtUb3RhbFN1cHBseQA="
+      }
+    ],
+    "resources": [
+      {
+        "callId": "transfer-1-2",
+        "instructions": 603568,
+        "diskReadBytes": 0,
+        "writeBytes": 208,
+        "minResourceFee": "9530"
+      },
+      {
+        "callId": "transfer-3-4",
+        "instructions": 603568,
+        "diskReadBytes": 0,
+        "writeBytes": 208,
+        "minResourceFee": "9530"
+      },
+      {
+        "callId": "mint-5",
+        "instructions": 537468,
+        "diskReadBytes": 0,
+        "writeBytes": 204,
+        "minResourceFee": "9308"
+      },
+      {
+        "callId": "burn-6",
+        "instructions": 537464,
+        "diskReadBytes": 0,
+        "writeBytes": 204,
+        "minResourceFee": "9308"
+      },
+      {
+        "callId": "supply",
+        "instructions": 422499,
+        "diskReadBytes": 0,
+        "writeBytes": 0,
+        "minResourceFee": "6484"
+      }
+    ],
+    "ledgerRange": [
+      6557456,
+      6557457
+    ]
+  },
+  "candidate": {
+    "callCount": 5,
+    "possiblePairs": 10,
+    "conflictCount": 3,
+    "conflictRatio": 0.3,
+    "pairs": [
+      {
+        "calls": [
+          "mint-5",
+          "burn-6"
+        ],
+        "keys": [
+          "AAAABgAAAAF8M3P9AzlYB6n8IB2TrUMf3EUskL5gwAp4uHE5ZzF2vwAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "mint-5",
+          "supply"
+        ],
+        "keys": [
+          "AAAABgAAAAF8M3P9AzlYB6n8IB2TrUMf3EUskL5gwAp4uHE5ZzF2vwAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      },
+      {
+        "calls": [
+          "burn-6",
+          "supply"
+        ],
+        "keys": [
+          "AAAABgAAAAF8M3P9AzlYB6n8IB2TrUMf3EUskL5gwAp4uHE5ZzF2vwAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      }
+    ],
+    "hotKeys": [
+      {
+        "key": "AAAABgAAAAF8M3P9AzlYB6n8IB2TrUMf3EUskL5gwAp4uHE5ZzF2vwAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ==",
+        "readers": [
+          "supply"
+        ],
+        "writers": [
+          "mint-5",
+          "burn-6"
+        ],
+        "conflictPairs": 3,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAABAAAADwAAAAtUb3RhbFN1cHBseQA="
+      }
+    ],
+    "resources": [
+      {
+        "callId": "transfer-1-2",
+        "instructions": 546905,
+        "diskReadBytes": 0,
+        "writeBytes": 208,
+        "minResourceFee": "9347"
+      },
+      {
+        "callId": "transfer-3-4",
+        "instructions": 546905,
+        "diskReadBytes": 0,
+        "writeBytes": 208,
+        "minResourceFee": "9347"
+      },
+      {
+        "callId": "mint-5",
+        "instructions": 537469,
+        "diskReadBytes": 0,
+        "writeBytes": 204,
+        "minResourceFee": "9308"
+      },
+      {
+        "callId": "burn-6",
+        "instructions": 537465,
+        "diskReadBytes": 0,
+        "writeBytes": 204,
+        "minResourceFee": "9308"
+      },
+      {
+        "callId": "supply",
+        "instructions": 422500,
+        "diskReadBytes": 0,
+        "writeBytes": 0,
+        "minResourceFee": "6484"
+      }
+    ],
+    "ledgerRange": [
+      6557456,
+      6557457
+    ]
+  },
+  "delta": {
+    "conflictCount": -4,
+    "conflictRatio": -0.4,
+    "instructions": -113323,
+    "diskReadBytes": 0,
+    "writeBytes": 0,
+    "minResourceFee": "-366"
+  }
+}

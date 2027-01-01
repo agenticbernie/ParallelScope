@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "verdict": "PASS",
+  "exitCode": 0,
+  "scope": "Declared contract-footprint contention estimate; not validator scheduling, throughput or measured performance.",
+  "reasons": [],
+  "baseline": {
+    "callCount": 2,
+    "possiblePairs": 1,
+    "conflictCount": 1,
+    "conflictRatio": 1,
+    "pairs": [
+      {
+        "calls": [
+          "transfer-1-2",
+          "mint-1-overlap"
+        ],
+        "keys": [
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAADAAAAAQAAAAE=",
+          "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ=="
+        ]
+      }
+    ],
+    "hotKeys": [
+      {
+        "key": "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAADAAAAAQAAAAE=",
+        "readers": [],
+        "writers": [
+          "transfer-1-2",
+          "mint-1-overlap"
+        ],
+        "conflictPairs": 1,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAB"
+      },
+      {
+        "key": "AAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABAAAAABAAAAAQAAAA8AAAALVG90YWxTdXBwbHkAAAAAAQ==",
+        "readers": [
+          "transfer-1-2"
+        ],
+        "writers": [
+          "mint-1-overlap"
+        ],
+        "conflictPairs": 1,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAABAAAADwAAAAtUb3RhbFN1cHBseQA="
+      }
+    ],
+    "resources": [
+      {
+        "callId": "transfer-1-2",
+        "instructions": 603568,
+        "diskReadBytes": 0,
+        "writeBytes": 208,
+        "minResourceFee": "9530"
+      },
+      {
+        "callId": "mint-1-overlap",
+        "instructions": 537468,
+        "diskReadBytes": 0,
+        "writeBytes": 204,
+        "minResourceFee": "9308"
+      }
+    ],
+    "ledgerRange": [
+      6557461,
+      6557462
+    ]
+  },
+  "candidate": {
+    "callCount": 2,
+    "possiblePairs": 1,
+    "conflictCount": 1,
+    "conflictRatio": 1,
+    "pairs": [
+      {
+        "calls": [
+          "transfer-1-2",
+          "mint-1-overlap"
+        ],
+        "keys": [
+          "AAAABgAAAAF8M3P9AzlYB6n8IB2TrUMf3EUskL5gwAp4uHE5ZzF2vwAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAADAAAAAQAAAAE="
+        ]
+      }
+    ],
+    "hotKeys": [
+      {
+        "key": "AAAABgAAAAF8M3P9AzlYB6n8IB2TrUMf3EUskL5gwAp4uHE5ZzF2vwAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAADAAAAAQAAAAE=",
+        "readers": [],
+        "writers": [
+          "transfer-1-2",
+          "mint-1-overlap"
+        ],
+        "conflictPairs": 1,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAB"
+      }
+    ],
+    "resources": [
+      {
+        "callId": "transfer-1-2",
+        "instructions": 546905,
+        "diskReadBytes": 0,
+        "writeBytes": 208,
+        "minResourceFee": "9347"
+      },
+      {
+        "callId": "mint-1-overlap",
+        "instructions": 537469,
+        "diskReadBytes": 0,
+        "writeBytes": 204,
+        "minResourceFee": "9308"
+      }
+    ],
+    "ledgerRange": [
+      6557462,
+      6557462
+    ]
+  },
+  "delta": {
+    "conflictCount": 0,
+    "conflictRatio": 0,
+    "instructions": -56662,
+    "diskReadBytes": 0,
+    "writeBytes": 0,
+    "minResourceFee": "-183"
+  }
+}

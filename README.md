@@ -4,6 +4,20 @@ A small, testnet-only CLI for reviewing **declared Soroban storage-footprint con
 
 **This is not a throughput benchmark or a prediction of actual validator scheduling.** No TPS, latency speedup or parallel-execution claim is inferred from a footprint.
 
+## Token-storage case study
+
+Inspired by [OpenZeppelin's documented total-supply storage rationale](https://docs.openzeppelin.com/stellar-contracts/tokens/fungible/fungible#total-supply), an **original simplified model** adds an unnecessary supply read to baseline transfers, then removes only that dependency. This is not OpenZeppelin's implementation or a claim about its performance.
+
+Genuine testnet captures measured **7/10 → 3/10 declared conflicting pairs**; the reverse comparison is BLOCKED. Thirty successful transactions and eight state snapshots verified equivalent outcomes and `sum(balances) = supply`, ending at 308. A shared-balance control still conflicts; invalid simulations yield UNKNOWN. This validates a concrete review use case, not external adoption or measured validator throughput.
+
+```sh
+npm run demo:token        # offline replay of genuine testnet captures
+npm run verify:token      # receipts, exact storage change and conservation
+npm run demo:token:live   # fresh isolated testnet deployment and experiment
+```
+
+See the [case study and compact matrix](docs/TOKEN_CASE_STUDY.md) and [90-second demo script](docs/TOKEN_DEMO_90S.md). Original counter demos and evidence remain unchanged.
+
 ## Setup
 
 - Node.js 22 or later and npm.
@@ -108,9 +122,9 @@ npm run verify:fresh            # isolated source copy, npm ci, checks, demo, Ru
 
 ## Verification and release evidence
 
-See [docs/STATUS.md](docs/STATUS.md) for acceptance status and the final exact checks. The evidence directory contains deployment IDs, upload/deployment/counter transaction hashes, raw receipts, eight live stateful parity steps, raw simulation captures, a reversed comparison and checksums. Synthetic evidence exists only in unit-test helpers and is never represented as live network evidence.
+See [docs/STATUS.md](docs/STATUS.md) for the original counter acceptance checkpoint and [the token case study](docs/TOKEN_CASE_STUDY.md#verification-checkpoint) for the latest verification. The original evidence directory contains deployment IDs, upload/deployment/counter transaction hashes, raw receipts, eight live stateful parity steps, raw simulation captures, a reversed comparison and checksums. Synthetic evidence exists only in unit-test helpers and is never represented as live network evidence.
 
-This workspace is prepared for a public repository but has not been pushed or submitted. A fresh-copy validation is performed with dependency and build output directories excluded; no existing wallet/configuration is required. Literal clone verification needs a committed Git source repository (local or remote); none was supplied and no commit was requested.
+Git now contains a committed baseline. The token case-study changes remain uncommitted and have not been pushed or submitted. The earlier fresh-copy validation excluded dependency and build output directories and required no existing wallet/configuration; it was not a literal Git-clone verification.
 
 ## License and AI contribution
 

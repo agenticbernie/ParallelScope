@@ -1,0 +1,17 @@
+{
+  "capturedAt": "2027-01-01T13:41:18.431Z",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "source": "GAPMTRWBG6J5QCS6OMV4VR3ZIPL3MXZ4ON6QLDTVGR44WWBXIW2LOUQI",
+  "baseline": {
+    "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+    "wasmHash": "1c6ee85ff3a6f021c7c8b5e330d74728f11aa807a941c65f98766562b64e2df0",
+    "uploadHash": "a4cffcaa495dee430fcde169dd1c11ca12cbcca30fa3419c097331a13f2e051c",
+    "deploymentHash": "8ac7175ff2cd7d058b04baaa109a964a2700dea46da3d9d5c4db09be1596bf7e"
+  },
+  "candidate": {
+    "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+    "wasmHash": "d1dae0ab4b6e41e4666c6755a8b8f2d778c826374bd1c9f146b08c8b722f18b2",
+    "uploadHash": "02ed701acd26d7550e9d2c188b6cceb98e25ed15629ae930379c6de315e153f1",
+    "deploymentHash": "8bb436b6ac22dedc0625636cdee61f64e6770fd9473dcc9440fcf41d4ab90645"
+  }
+}

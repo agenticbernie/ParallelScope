@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2027-01-01T13:43:35.454Z",
+  "network": {
+    "name": "testnet",
+    "rpcUrl": "https://soroban-testnet.stellar.org",
+    "passphrase": "Test SDF Network ; September 2015",
+    "protocolVersion": 30
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "network": "testnet",
+    "rpcUrl": "https://soroban-testnet.stellar.org",
+    "source": "GAPMTRWBG6J5QCS6OMV4VR3ZIPL3MXZ4ON6QLDTVGR44WWBXIW2LOUQI",
+    "baseline": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+    "candidate": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+    "calls": [
+      {
+        "id": "balance-1",
+        "method": "balance",
+        "args": [
+          {
+            "type": "u32",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "balance-2",
+        "method": "balance",
+        "args": [
+          {
+            "type": "u32",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "id": "balance-3",
+        "method": "balance",
+        "args": [
+          {
+            "type": "u32",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "id": "balance-4",
+        "method": "balance",
+        "args": [
+          {
+            "type": "u32",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "id": "balance-5",
+        "method": "balance",
+        "args": [
+          {
+            "type": "u32",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "id": "balance-6",
+        "method": "balance",
+        "args": [
+          {
+            "type": "u32",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "id": "supply",
+        "method": "total_supply",
+        "args": []
+      }
+    ],
+    "thresholds": {
+      "maxConflictPairIncrease": 0,
+      "maxConflictRatioIncrease": 0
+    },
+    "maxLedgerDrift": 10
+  },
+  "samples": [
+    {
+      "side": "baseline",
+      "callId": "balance-1",
+      "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+      "capturedAt": "2027-01-01T13:43:31.025Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66vAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAHYmFsYW5jZQAAAAABAAAAAwAAAAEAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAc2zynp+g77lVk+K7GNpu/T1KcGKbQBj5m3kZtwm9MO6AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAABAAAAAQAAAAYAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAUAAAAAQAAAAccbuhf86bwIcfIteMw10co8RqoB6lBxl+YdmVitk4t8AAAAAAABnp9AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAE=",
+          "AAAAAQAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAF8="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAABf"
+          }
+        ],
+        "latestLedger": 6557469
+      }
+    },
+    {
+      "side": "candidate",
+      "callId": "balance-1",
+      "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+      "capturedAt": "2027-01-01T13:43:31.326Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66vAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAHYmFsYW5jZQAAAAABAAAAAwAAAAEAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAXwzc/0DOVgHqfwgHZOtQx/cRSyQvmDACni4cTlnMXa/AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAABAAAAAQAAAAYAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAUAAAAAQAAAAfR2uCrS25B5GZsZ1WouPLXeMgmN0vRyfFGsIyLci8YsgAAAAAABnp+AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAE=",
+          "AAAAAQAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAF8="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAABf"
+          }
+        ],
+        "latestLedger": 6557469
+      }
+    },
+    {
+      "side": "baseline",
+      "callId": "balance-2",
+      "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+      "capturedAt": "2027-01-01T13:43:31.722Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66vAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAHYmFsYW5jZQAAAAABAAAAAwAAAAIAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAc2zynp+g77lVk+K7GNpu/T1KcGKbQBj5m3kZtwm9MO6AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAACAAAAAQAAAAYAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAUAAAAAQAAAAccbuhf86bwIcfIteMw10co8RqoB6lBxl+YdmVitk4t8AAAAAAABnp9AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAI=",
+          "AAAAAQAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAADc="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAA3"
+          }
+        ],
+        "latestLedger": 6557469
+      }
+    },
+    {
+      "side": "candidate",
+      "callId": "balance-2",
+      "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+      "capturedAt": "2027-01-01T13:43:32.182Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66wAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAHYmFsYW5jZQAAAAABAAAAAwAAAAIAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAXwzc/0DOVgHqfwgHZOtQx/cRSyQvmDACni4cTlnMXa/AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAACAAAAAQAAAAYAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAUAAAAAQAAAAfR2uCrS25B5GZsZ1WouPLXeMgmN0vRyfFGsIyLci8YsgAAAAAABnp+AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAI=",
+          "AAAAAQAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAADc="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAA3"
+          }
+        ],
+        "latestLedger": 6557469
+      }
+    },
+    {
+      "side": "baseline",
+      "callId": "balance-3",
+      "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+      "capturedAt": "2027-01-01T13:43:32.515Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66wAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAHYmFsYW5jZQAAAAABAAAAAwAAAAMAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAc2zynp+g77lVk+K7GNpu/T1KcGKbQBj5m3kZtwm9MO6AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAADAAAAAQAAAAYAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAUAAAAAQAAAAccbuhf86bwIcfIteMw10co8RqoB6lBxl+YdmVitk4t8AAAAAAABnp9AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAM=",
+          "AAAAAQAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAEk="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAABJ"
+          }
+        ],
+        "latestLedger": 6557469
+      }
+    },
+    {
+      "side": "candidate",
+      "callId": "balance-3",
+      "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+      "capturedAt": "2027-01-01T13:43:32.833Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66wAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAHYmFsYW5jZQAAAAABAAAAAwAAAAMAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAXwzc/0DOVgHqfwgHZOtQx/cRSyQvmDACni4cTlnMXa/AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAADAAAAAQAAAAYAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAUAAAAAQAAAAfR2uCrS25B5GZsZ1WouPLXeMgmN0vRyfFGsIyLci8YsgAAAAAABnp+AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAM=",
+          "AAAAAQAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAEk="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAABJ"
+          }
+        ],
+        "latestLedger": 6557469
+      }
+    },
+    {
+      "side": "baseline",
+      "callId": "balance-4",
+      "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+      "capturedAt": "2027-01-01T13:43:33.133Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66xAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAHYmFsYW5jZQAAAAABAAAAAwAAAAQAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAc2zynp+g77lVk+K7GNpu/T1KcGKbQBj5m3kZtwm9MO6AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAEAAAAAQAAAAYAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAUAAAAAQAAAAccbuhf86bwIcfIteMw10co8RqoB6lBxl+YdmVitk4t8AAAAAAABnp9AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAQ=",
+          "AAAAAQAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAC8="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAAv"
+          }
+        ],
+        "latestLedger": 6557469
+      }
+    },
+    {
+      "side": "candidate",
+      "callId": "balance-4",
+      "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+      "capturedAt": "2027-01-01T13:43:33.420Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66xAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAHYmFsYW5jZQAAAAABAAAAAwAAAAQAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAXwzc/0DOVgHqfwgHZOtQx/cRSyQvmDACni4cTlnMXa/AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAEAAAAAQAAAAYAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAUAAAAAQAAAAfR2uCrS25B5GZsZ1WouPLXeMgmN0vRyfFGsIyLci8YsgAAAAAABnp+AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAQ=",
+          "AAAAAQAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAC8="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAAv"
+          }
+        ],
+        "latestLedger": 6557470
+      }
+    },
+    {
+      "side": "baseline",
+      "callId": "balance-5",
+      "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+      "capturedAt": "2027-01-01T13:43:33.703Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66xAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAHYmFsYW5jZQAAAAABAAAAAwAAAAUAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAc2zynp+g77lVk+K7GNpu/T1KcGKbQBj5m3kZtwm9MO6AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAFAAAAAQAAAAYAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAUAAAAAQAAAAccbuhf86bwIcfIteMw10co8RqoB6lBxl+YdmVitk4t8AAAAAAABnp9AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAU=",
+          "AAAAAQAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAAo="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAAK"
+          }
+        ],
+        "latestLedger": 6557470
+      }
+    },
+    {
+      "side": "candidate",
+      "callId": "balance-5",
+      "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+      "capturedAt": "2027-01-01T13:43:33.993Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66xAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAHYmFsYW5jZQAAAAABAAAAAwAAAAUAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAXwzc/0DOVgHqfwgHZOtQx/cRSyQvmDACni4cTlnMXa/AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAFAAAAAQAAAAYAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAUAAAAAQAAAAfR2uCrS25B5GZsZ1WouPLXeMgmN0vRyfFGsIyLci8YsgAAAAAABnp+AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAU=",
+          "AAAAAQAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAAAo="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAAK"
+          }
+        ],
+        "latestLedger": 6557470
+      }
+    },
+    {
+      "side": "baseline",
+      "callId": "balance-6",
+      "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+      "capturedAt": "2027-01-01T13:43:34.270Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66yAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAHYmFsYW5jZQAAAAABAAAAAwAAAAYAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAc2zynp+g77lVk+K7GNpu/T1KcGKbQBj5m3kZtwm9MO6AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAGAAAAAQAAAAYAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAUAAAAAQAAAAccbuhf86bwIcfIteMw10co8RqoB6lBxl+YdmVitk4t8AAAAAAABnp9AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAY=",
+          "AAAAAQAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAABQ="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAAU"
+          }
+        ],
+        "latestLedger": 6557470
+      }
+    },
+    {
+      "side": "candidate",
+      "callId": "balance-6",
+      "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+      "capturedAt": "2027-01-01T13:43:34.554Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66yAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAHYmFsYW5jZQAAAAABAAAAAwAAAAYAAAAAAAAAAAAAAAA=",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAXwzc/0DOVgHqfwgHZOtQx/cRSyQvmDACni4cTlnMXa/AAAAEAAAAAEAAAACAAAADwAAAAdCYWxhbmNlAAAAAAMAAAAGAAAAAQAAAAYAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAUAAAAAQAAAAfR2uCrS25B5GZsZ1WouPLXeMgmN0vRyfFGsIyLci8YsgAAAAAABnp+AAAAAAAAAAAAAAAAAAAZZw==",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAPAAAAB2JhbGFuY2UAAAAAAwAAAAY=",
+          "AAAAAQAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAHYmFsYW5jZQAAAAAFAAAAAAAAABQ="
+        ],
+        "minResourceFee": "6503",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAAU"
+          }
+        ],
+        "latestLedger": 6557470
+      }
+    },
+    {
+      "side": "baseline",
+      "callId": "supply",
+      "contractId": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+      "capturedAt": "2027-01-01T13:43:34.860Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66yAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAMdG90YWxfc3VwcGx5AAAAAAAAAAAAAAAAAAAAAA==",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAc2zynp+g77lVk+K7GNpu/T1KcGKbQBj5m3kZtwm9MO6AAAAEAAAAAEAAAABAAAADwAAAAtUb3RhbFN1cHBseQAAAAABAAAABgAAAAHNs8p6foO+5VZPiuxjabv09SnBim0AY+Zt5GbcJvTDugAAABQAAAABAAAABxxu6F/zpvAhx8i14zDXRyjxGqgHqUHGX5h2ZWK2Ti3wAAAAAAAGcmMAAAAAAAAAAAAAAAAAABlU",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAAPAAAADHRvdGFsX3N1cHBseQAAAAE=",
+          "AAAAAQAAAAAAAAABzbPKen6DvuVWT4rsY2m79PUpwYptAGPmbeRm3Cb0w7oAAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAMdG90YWxfc3VwcGx5AAAABQAAAAAAAAEs"
+        ],
+        "minResourceFee": "6484",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAEs"
+          }
+        ],
+        "latestLedger": 6557470
+      }
+    },
+    {
+      "side": "candidate",
+      "callId": "supply",
+      "contractId": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+      "capturedAt": "2027-01-01T13:43:35.172Z",
+      "requestXdr": "AAAAAgAAAAAeycbBN5PYCl5zK8rHeUPXtl88c30FjnU0ectYN0W0twAAAGQAZA7/AAAAFQAAAAEAAAAAAAAAAAAAAABrN66zAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAMdG90YWxfc3VwcGx5AAAAAAAAAAAAAAAAAAAAAA==",
+      "response": {
+        "transactionData": "AAAAAAAAAAMAAAAGAAAAAXwzc/0DOVgHqfwgHZOtQx/cRSyQvmDACni4cTlnMXa/AAAAEAAAAAEAAAABAAAADwAAAAtUb3RhbFN1cHBseQAAAAABAAAABgAAAAF8M3P9AzlYB6n8IB2TrUMf3EUskL5gwAp4uHE5ZzF2vwAAABQAAAABAAAAB9Ha4KtLbkHkZmxnVai48td4yCY3S9HJ8UawjItyLxiyAAAAAAAGcmQAAAAAAAAAAAAAAAAAABlU",
+        "events": [
+          "AAAAAQAAAAAAAAAAAAAAAgAAAAAAAAADAAAADwAAAAdmbl9jYWxsAAAAAA0AAAAgfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAAPAAAADHRvdGFsX3N1cHBseQAAAAE=",
+          "AAAAAQAAAAAAAAABfDNz/QM5WAep/CAdk61DH9xFLJC+YMAKeLhxOWcxdr8AAAACAAAAAAAAAAIAAAAPAAAACWZuX3JldHVybgAAAAAAAA8AAAAMdG90YWxfc3VwcGx5AAAABQAAAAAAAAEs"
+        ],
+        "minResourceFee": "6484",
+        "results": [
+          {
+            "auth": [],
+            "xdr": "AAAABQAAAAAAAAEs"
+          }
+        ],
+        "latestLedger": 6557470
+      }
+    }
+  ]
+}

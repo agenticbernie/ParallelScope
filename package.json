@@ -16,7 +16,10 @@
     "verify:live": "tsx scripts/verify-live.ts",
     "verify:fresh": "tsx scripts/verify-fresh.ts",
     "demo": "tsx src/cli.ts replay evidence/testnet-2027-01-01/testnet.json",
-    "demo:live": "tsx scripts/live-demo.ts"
+    "demo:live": "tsx scripts/live-demo.ts",
+    "demo:token": "tsx src/cli.ts replay evidence/token-supply-2027-01-01/testnet.json",
+    "demo:token:live": "tsx scripts/token-live-demo.ts",
+    "verify:token": "tsx scripts/verify-token.ts"
   },
   "overrides": { "axios": "1.23.0" },
   "dependencies": { "@stellar/stellar-sdk": "17.5.0" },

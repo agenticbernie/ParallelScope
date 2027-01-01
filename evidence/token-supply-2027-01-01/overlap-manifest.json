@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "network": "testnet",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "source": "GAPMTRWBG6J5QCS6OMV4VR3ZIPL3MXZ4ON6QLDTVGR44WWBXIW2LOUQI",
+  "baseline": "CDG3HST2P2B35ZKWJ6FOYY3JXP2PKKOBRJWQAY7GNXSGNXBG6TB3VS5T",
+  "candidate": "CB6DG475AM4VQB5J7QQB3E5NIMP5YRJMSC7GBQAKPC4HCOLHGF3L72D2",
+  "calls": [
+    {
+      "id": "transfer-1-2",
+      "method": "transfer",
+      "args": [
+        {
+          "type": "u32",
+          "value": 1
+        },
+        {
+          "type": "u32",
+          "value": 2
+        },
+        {
+          "type": "u64",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "id": "mint-1-overlap",
+      "method": "mint",
+      "args": [
+        {
+          "type": "u32",
+          "value": 1
+        },
+        {
+          "type": "u64",
+          "value": "11"
+        }
+      ]
+    }
+  ],
+  "thresholds": {
+    "maxConflictPairIncrease": 0,
+    "maxConflictRatioIncrease": 0
+  },
+  "maxLedgerDrift": 10
+}

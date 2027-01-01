@@ -1,0 +1,7 @@
+{
+  "forwardCaptureCommandMs": 11426.853384000002,
+  "reverseCaptureCommandMs": 9561.227561999985,
+  "replaySamples": 20,
+  "replayMedianMs": 50.91500300000189,
+  "note": "Local command wall time and offline replay CPU timing, not transaction execution latency, validator throughput or an optimization speedup claim."
+}

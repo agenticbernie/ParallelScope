@@ -1,0 +1,126 @@
+[
+  {
+    "id": "seed-user-1",
+    "method": "mint",
+    "expectedReturn": "100",
+    "hashes": [
+      "e87ace1b44aa96031bd776904f32c73465f8bbdde0cbd10547718499193c9958",
+      "f2039fc2a21312e24b4bec5da2a0c4ee5f2bd50646d378df47382353e3d160d0"
+    ]
+  },
+  {
+    "id": "seed-user-2",
+    "method": "mint",
+    "expectedReturn": "50",
+    "hashes": [
+      "e6b7b0ed836d89c6ed6c21368e53d32dec27dc830da0f1c3caa158e59d3336cf",
+      "40733a99de58567d072858454b70ad67380fbf2ceda3d06678a3dcc8817e0b94"
+    ]
+  },
+  {
+    "id": "seed-user-3",
+    "method": "mint",
+    "expectedReturn": "80",
+    "hashes": [
+      "e0bb259391d4142dd54e78712020a96a5a21532bb57c7b6ddfbbd3d25c7cb261",
+      "69db32ae8d65509b02eabf366ece72e1195034996ce240be86dcefce1a657a43"
+    ]
+  },
+  {
+    "id": "seed-user-4",
+    "method": "mint",
+    "expectedReturn": "40",
+    "hashes": [
+      "17ef2c1088b31cf188ed9cf6295d941786d851c7e775dd50149ea5af5512fa64",
+      "07e4402d324c53de35bc28d241aa0503aa668c95a4be4161ef37621fa419f308"
+    ]
+  },
+  {
+    "id": "seed-user-5",
+    "method": "mint",
+    "expectedReturn": "10",
+    "hashes": [
+      "be29e921c59f0b40ba71504cefc4b93455c0451f7a28f2de1d6ca55399c61a44",
+      "734b18a89de09fbfc9146f630c07246c8a0fbbb451eff50337e72f5b89c74751"
+    ]
+  },
+  {
+    "id": "seed-user-6",
+    "method": "mint",
+    "expectedReturn": "20",
+    "hashes": [
+      "0b2388cc8b97b1b2cb9f970876e032c7cfb515b80ae012759fe3cab3a3063517",
+      "37819b946636f7a70f72fb039459e829d467d9844db0f98af6e0964d58c3fc14"
+    ]
+  },
+  {
+    "id": "transfer-1-2",
+    "method": "transfer",
+    "expectedReturn": "55",
+    "hashes": [
+      "0c147091653d64fec7311b78fb59f350b116de64d03db5eb96cb1d65e82a285d",
+      "ca07e5f4c1ce09aad7ca8b0cfde8e5f2ad9df2300fe7d63b50f0d0f03f538cbb"
+    ],
+    "snapshot": "state-01-transfer-1-2.json"
+  },
+  {
+    "id": "transfer-3-4",
+    "method": "transfer",
+    "expectedReturn": "47",
+    "hashes": [
+      "feb7460f716857fcabad83e7c522e4226c483931550b877cc514ca5a1b7bdf08",
+      "a13a67586ad7d3e926d1578aa7a8d2ab45eeab646bd1854847b9f7a98f1169c4"
+    ],
+    "snapshot": "state-02-transfer-3-4.json"
+  },
+  {
+    "id": "mint-5",
+    "method": "mint",
+    "expectedReturn": "21",
+    "hashes": [
+      "f5330a35c01d62b7a4a12b4c28915ebe43172f43fe76a52be28a5c6d09df1759",
+      "d35cbf304a6a065453a56849e0feaddd79938c285797c25efae86574e7fcc453"
+    ],
+    "snapshot": "state-03-mint-5.json"
+  },
+  {
+    "id": "burn-6",
+    "method": "burn",
+    "expectedReturn": "17",
+    "hashes": [
+      "fdf8054e83b2ec86f7f673eaca9fbeac8167adbca79fca8fcecc68765017794d",
+      "a78c639764a8f05c919e28de00ab46bef7a2cc5a997272809b1786e82138e2de"
+    ],
+    "snapshot": "state-04-burn-6.json"
+  },
+  {
+    "id": "supply",
+    "method": "total_supply",
+    "expectedReturn": "308",
+    "hashes": [
+      "ce03c4b85fa9b5db6bb46a9260ef918e23501a2e4ba71b12a189eb44f8096c28",
+      "f6edfeaba2276e3814a21f2934c675c16fdab215c6544f43c1ae6b239df9f140"
+    ],
+    "snapshot": "state-05-supply.json"
+  },
+  {
+    "id": "self-transfer",
+    "method": "transfer",
+    "expectedReturn": "95",
+    "hashes": [
+      "0a9f82560bcbfeff2cec1c70e4280266709664a969b7403851679f3f168a6479",
+      "2617400381f006f73c016e8fea4272b5ae1a7385d915c747740b6cd0674e1a47"
+    ],
+    "snapshot": "state-06-self-transfer.json"
+  },
+  {
+    "id": "zero-transfer",
+    "method": "transfer",
+    "expectedReturn": "55",
+    "hashes": [
+      "7585fcbaae6d4206934e249d93aafc3bc93347451e60b775d84a17918ddcd6ac",
+      "0aa93466de0b2de30275a6570518547a071fc8a46fff34b77489b18d472f32fe"
+    ],
+    "snapshot": "state-07-zero-transfer.json"
+  }
+]

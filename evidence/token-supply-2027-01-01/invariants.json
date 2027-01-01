@@ -1,0 +1,218 @@
+[
+  {
+    "file": "state-00-initial.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "100",
+          "50",
+          "80",
+          "40",
+          "10",
+          "20"
+        ],
+        "supply": "300"
+      },
+      "candidate": {
+        "balances": [
+          "100",
+          "50",
+          "80",
+          "40",
+          "10",
+          "20"
+        ],
+        "supply": "300"
+      }
+    }
+  },
+  {
+    "file": "state-01-transfer-1-2.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "95",
+          "55",
+          "80",
+          "40",
+          "10",
+          "20"
+        ],
+        "supply": "300"
+      },
+      "candidate": {
+        "balances": [
+          "95",
+          "55",
+          "80",
+          "40",
+          "10",
+          "20"
+        ],
+        "supply": "300"
+      }
+    }
+  },
+  {
+    "file": "state-02-transfer-3-4.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "10",
+          "20"
+        ],
+        "supply": "300"
+      },
+      "candidate": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "10",
+          "20"
+        ],
+        "supply": "300"
+      }
+    }
+  },
+  {
+    "file": "state-03-mint-5.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "20"
+        ],
+        "supply": "311"
+      },
+      "candidate": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "20"
+        ],
+        "supply": "311"
+      }
+    }
+  },
+  {
+    "file": "state-04-burn-6.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      },
+      "candidate": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      }
+    }
+  },
+  {
+    "file": "state-05-supply.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      },
+      "candidate": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      }
+    }
+  },
+  {
+    "file": "state-06-self-transfer.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      },
+      "candidate": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      }
+    }
+  },
+  {
+    "file": "state-07-zero-transfer.json",
+    "state": {
+      "baseline": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      },
+      "candidate": {
+        "balances": [
+          "95",
+          "55",
+          "73",
+          "47",
+          "21",
+          "17"
+        ],
+        "supply": "308"
+      }
+    }
+  }
+]

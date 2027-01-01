@@ -1,3 +1,5 @@
+![ParallelScope logo](parallelscope-symbol.png)
+
 # ParallelScope v0.1.0
 
 A small, testnet-only CLI for reviewing **declared Soroban storage-footprint contention** between two contract versions. It compares the same methods and arguments on corresponding deployments, prints an ASCII conflict heatmap, and emits machine-readable evidence and a fail-closed CI verdict.
@@ -125,6 +127,12 @@ npm run verify:fresh            # isolated source copy, npm ci, checks, demo, Ru
 See [docs/STATUS.md](docs/STATUS.md) for the original counter acceptance checkpoint and [the token case study](docs/TOKEN_CASE_STUDY.md#verification-checkpoint) for the latest verification. The original evidence directory contains deployment IDs, upload/deployment/counter transaction hashes, raw receipts, eight live stateful parity steps, raw simulation captures, a reversed comparison and checksums. Synthetic evidence exists only in unit-test helpers and is never represented as live network evidence.
 
 The token case study is committed and public in [`40dac6a`](https://github.com/agenticbernie/ParallelScope/commit/40dac6a2074e2c91909e8e281de25931486a80fc). Fresh-clone verification from the public GitHub repository at that commit passed on 2027-01-01: `npm ci`, `npm run check` (build, strict typecheck and **38/38 tests**), `npm run verify:evidence` and `npm run verify:token`. This was a literal `git clone`, separate from the earlier source-copy validation.
+
+## Author
+
+ParallelScope is authored by **Bernie Nguyen**, Founder & Lead of **HackOn Team**.
+
+![HackOn Team logo](hackonteam-logo.png)
 
 ## License and AI contribution
 

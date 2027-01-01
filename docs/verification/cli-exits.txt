@@ -1,0 +1,15 @@
+Compiled CLI verification — 2027-01-01 16:18:22 ICT
+
+node dist/cli.js replay evidence/testnet-2027-01-01/testnet.json
+  Observed: PASS, exit 0. Expected: PASS, exit 0.
+
+node dist/cli.js replay evidence/testnet-2027-01-01/reversed.json
+  Observed: BLOCKED, exit 1. Expected: BLOCKED, exit 1.
+
+node dist/cli.js replay evidence/does-not-exist.json
+  Observed: UNKNOWN, exit 2. Expected: UNKNOWN, exit 2.
+
+All checks passed. The first two commands replay genuine recorded testnet
+simulations, with the second intentionally reversing deployment roles. The
+third checks local input failure, not a claimed live RPC outage. Transport and
+simulation error behavior is covered by explicit synthetic unit tests.

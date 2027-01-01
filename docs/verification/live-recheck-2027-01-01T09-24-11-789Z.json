@@ -1,0 +1,147 @@
+{
+  "completedAt": "2027-01-01T09:24:11.789Z",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "results": [
+    {
+      "label": "upload-baseline",
+      "hash": "b6a150974557831e88166545f21100b1d2353e1d1e24c688152f4e002bd64a5a",
+      "ledger": 6554090,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "deploy-baseline",
+      "hash": "06749195d2039e52c5de1033836ee4fadb73022f142022aeb69adb7ed059087b",
+      "ledger": 6554091,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "upload-candidate",
+      "hash": "f625d68d6ee0511e6c629cf4ac2b23ac4c764b13fea815a2152985a300926005",
+      "ledger": 6554092,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "deploy-candidate",
+      "hash": "32e3558e5e1d9672e6c71262b760e8e75dca99df8411cf44690a3428212b7e7c",
+      "ledger": 6554093,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-get-1-0",
+      "hash": "f4be10c49e4cec49c713f86071ecfb5bfbb7190470db98ee19282d383eab2e98",
+      "ledger": 6554094,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-candidate-get-1-0",
+      "hash": "a2b88e52efc5811c540ff121d71eba4c14b8d1eeb2450d25ac0866ff3bbb6c4e",
+      "ledger": 6554095,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-get-2-1",
+      "hash": "1bd1305b0f86474cc40ef0ba05dbc6b2dcbbcd71f47c3c3a005dcd3a73720801",
+      "ledger": 6554096,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-candidate-get-2-1",
+      "hash": "3f7cac3eb1b3d769142e8bfd542ca445ec33376a2fd84be5da5fb6e5ae76541b",
+      "ledger": 6554097,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-increment-1-2",
+      "hash": "bf17fc8a8b9a865fa9f72cac8cd4fa7f958b85f36fb71ba7674acf7787327d76",
+      "ledger": 6554098,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-candidate-increment-1-2",
+      "hash": "7649df5043af40feb6879c98940f030d958f2812dbd39fe3c9d3e6656ff16a22",
+      "ledger": 6554099,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-increment-2-3",
+      "hash": "077679174c3d74f8e91ac4a0b57760ffe95199be6eb8ae55ba83ed557e8215ce",
+      "ledger": 6554100,
+      "status": "SUCCESS",
+      "hostTimingVaried": false
+    },
+    {
+      "label": "parity-candidate-increment-2-3",
+      "hash": "65166de445cedad2dcad9405609d6e540f93cc2ce0b4d1aaac36087540fd2932",
+      "ledger": 6554101,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-increment-1-4",
+      "hash": "ec422718e6f9cf4d2ae86afb87df62cc1cff482a33a18aeabcd9efae9329b129",
+      "ledger": 6554102,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-candidate-increment-1-4",
+      "hash": "bd9fa9bc70d87bd54ee7e56914dc9440bbad11b4b85ee9fc4f0d4587bdd066a5",
+      "ledger": 6554103,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-get-1-5",
+      "hash": "960dd85f211ed566bd2772c9c5b438ddae571fd4a96436033a2331a0de9395dc",
+      "ledger": 6554104,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-candidate-get-1-5",
+      "hash": "84b2cff4b295796c7cae39c43bcd026517ae2616b0a94efb061ad392efdc2172",
+      "ledger": 6554105,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-get-2-6",
+      "hash": "c3709b14bf15efab198d4723261fd71a60284d3015e228e1c6a7b8fdf35f9fdf",
+      "ledger": 6554106,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-candidate-get-2-6",
+      "hash": "57dbe1adccab3da35647e8cb8600ffa08ac4828479454a0664bd3af38f472c7e",
+      "ledger": 6554107,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    },
+    {
+      "label": "parity-baseline-get-3-7",
+      "hash": "2b2e2486b4e69d89efb14840577b8ea570268198e686f9750ad3ad9fc18bf798",
+      "ledger": 6554108,
+      "status": "SUCCESS",
+      "hostTimingVaried": false
+    },
+    {
+      "label": "parity-candidate-get-3-7",
+      "hash": "22f405e64f1d939a999dbec71a74c0d0f61521293bcac7d9dd464a033e577514",
+      "ledger": 6554109,
+      "status": "SUCCESS",
+      "hostTimingVaried": true
+    }
+  ],
+  "comparison": "Exact ledger/hash/envelope/result and metadata comparison, normalizing only host diagnostic core_metrics/invoke_time_nsecs u64 values. All saved raw evidence is unchanged."
+}

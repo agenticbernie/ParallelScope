@@ -1,0 +1,24 @@
+{
+  "name": "parallelscope",
+  "version": "0.1.0",
+  "description": "Declared Soroban storage-footprint contention regression checks",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "parallelscope": "dist/cli.js" },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "check": "npm run build && npm run typecheck && npm test",
+    "verify:evidence": "tsx scripts/verify-evidence.ts",
+    "verify:live": "tsx scripts/verify-live.ts",
+    "verify:fresh": "tsx scripts/verify-fresh.ts",
+    "demo": "tsx src/cli.ts replay evidence/testnet-2027-01-01/testnet.json",
+    "demo:live": "tsx scripts/live-demo.ts"
+  },
+  "overrides": { "axios": "1.23.0" },
+  "dependencies": { "@stellar/stellar-sdk": "17.5.0" },
+  "devDependencies": { "@types/node": "^24.0.0", "tsx": "^4.21.0", "typescript": "^5.9.3" }
+}

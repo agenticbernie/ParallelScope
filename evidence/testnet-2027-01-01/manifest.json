@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "network": "testnet",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "source": "GD6L6J57AXVOFJESBX2HIR4NTZ7YMNVMOWGGA64PYUGY5Z7PZS7OGZ3W",
+  "baseline": "CCNYW3DOENPTF4WRUGAFUKOQ74LZSPUDFYG4XDCNQIECCCPU7SF5DEMN",
+  "candidate": "CAO37KK6XONY5XJ4EZCOMUG3RNIAR7QFAAX3VYHZGSUUHDLZKJDUBEMP",
+  "calls": [
+    {
+      "id": "alice-write-1",
+      "method": "increment",
+      "args": [
+        {
+          "type": "u32",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "bob-write",
+      "method": "increment",
+      "args": [
+        {
+          "type": "u32",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "alice-write-2",
+      "method": "increment",
+      "args": [
+        {
+          "type": "u32",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "alice-read",
+      "method": "get",
+      "args": [
+        {
+          "type": "u32",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "bob-read",
+      "method": "get",
+      "args": [
+        {
+          "type": "u32",
+          "value": 2
+        }
+      ]
+    }
+  ],
+  "thresholds": {
+    "maxConflictPairIncrease": 0,
+    "maxConflictRatioIncrease": 0
+  },
+  "maxLedgerDrift": 10
+}

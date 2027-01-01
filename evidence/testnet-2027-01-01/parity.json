@@ -1,0 +1,90 @@
+[
+  {
+    "method": "get",
+    "user": 1,
+    "expected": "0",
+    "baseline": "0",
+    "candidate": "0",
+    "hashes": [
+      "f4be10c49e4cec49c713f86071ecfb5bfbb7190470db98ee19282d383eab2e98",
+      "a2b88e52efc5811c540ff121d71eba4c14b8d1eeb2450d25ac0866ff3bbb6c4e"
+    ]
+  },
+  {
+    "method": "get",
+    "user": 2,
+    "expected": "0",
+    "baseline": "0",
+    "candidate": "0",
+    "hashes": [
+      "1bd1305b0f86474cc40ef0ba05dbc6b2dcbbcd71f47c3c3a005dcd3a73720801",
+      "3f7cac3eb1b3d769142e8bfd542ca445ec33376a2fd84be5da5fb6e5ae76541b"
+    ]
+  },
+  {
+    "method": "increment",
+    "user": 1,
+    "expected": "1",
+    "baseline": "1",
+    "candidate": "1",
+    "hashes": [
+      "bf17fc8a8b9a865fa9f72cac8cd4fa7f958b85f36fb71ba7674acf7787327d76",
+      "7649df5043af40feb6879c98940f030d958f2812dbd39fe3c9d3e6656ff16a22"
+    ]
+  },
+  {
+    "method": "increment",
+    "user": 2,
+    "expected": "1",
+    "baseline": "1",
+    "candidate": "1",
+    "hashes": [
+      "077679174c3d74f8e91ac4a0b57760ffe95199be6eb8ae55ba83ed557e8215ce",
+      "65166de445cedad2dcad9405609d6e540f93cc2ce0b4d1aaac36087540fd2932"
+    ]
+  },
+  {
+    "method": "increment",
+    "user": 1,
+    "expected": "2",
+    "baseline": "2",
+    "candidate": "2",
+    "hashes": [
+      "ec422718e6f9cf4d2ae86afb87df62cc1cff482a33a18aeabcd9efae9329b129",
+      "bd9fa9bc70d87bd54ee7e56914dc9440bbad11b4b85ee9fc4f0d4587bdd066a5"
+    ]
+  },
+  {
+    "method": "get",
+    "user": 1,
+    "expected": "2",
+    "baseline": "2",
+    "candidate": "2",
+    "hashes": [
+      "960dd85f211ed566bd2772c9c5b438ddae571fd4a96436033a2331a0de9395dc",
+      "84b2cff4b295796c7cae39c43bcd026517ae2616b0a94efb061ad392efdc2172"
+    ]
+  },
+  {
+    "method": "get",
+    "user": 2,
+    "expected": "1",
+    "baseline": "1",
+    "candidate": "1",
+    "hashes": [
+      "c3709b14bf15efab198d4723261fd71a60284d3015e228e1c6a7b8fdf35f9fdf",
+      "57dbe1adccab3da35647e8cb8600ffa08ac4828479454a0664bd3af38f472c7e"
+    ]
+  },
+  {
+    "method": "get",
+    "user": 3,
+    "expected": "0",
+    "baseline": "0",
+    "candidate": "0",
+    "hashes": [
+      "2b2e2486b4e69d89efb14840577b8ea570268198e686f9750ad3ad9fc18bf798",
+      "22f405e64f1d939a999dbec71a74c0d0f61521293bcac7d9dd464a033e577514"
+    ]
+  }
+]

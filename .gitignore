@@ -1,0 +1,8 @@
+node_modules/
+dist/
+contracts/target/
+contracts/**/test_snapshots/
+.env*
+*.secret
+*.log
+.claude/

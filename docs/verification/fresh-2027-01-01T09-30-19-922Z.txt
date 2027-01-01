@@ -1,0 +1,419 @@
+Fresh isolated source copy verification: 2027-01-01T09:26:24.851Z
+Directory: /tmp/parallelscope-fresh-3qyOMI/source
+Excluded: node_modules, target, dist, .git, .claude, test_snapshots
+This is a fresh-copy test, not a claim of cloning an unpublished remote repository.
+Shared npm/Cargo download caches and installed toolchains may be used.
+
+$ npm ci
+
+added 49 packages, and audited 50 packages in 4s
+
+11 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+Exit: 0; error: none
+
+$ npm run check
+
+> parallelscope@0.1.0 check
+> npm run build && npm run typecheck && npm test
+
+
+> parallelscope@0.1.0 build
+> tsc
+
+
+> parallelscope@0.1.0 typecheck
+> tsc -p tsconfig.check.json
+
+
+> parallelscope@0.1.0 test
+> tsx --test test/*.test.ts
+
+✔ terminal report sanitizes control characters and injected lines in error reasons (8.727306ms)
+✔ footprint conflict matrix covers read/read, read/write, write/write and disjoint (39.808147ms)
+✔ duplicate keys are deduplicated per call and a pair lists each shared key once (1.204987ms)
+✔ duplicate call IDs are rejected (1.273452ms)
+✔ same-user calls remain distinct scheduled calls and conflict on shared writable key (1.646989ms)
+✔ synthetic evidence with equal returns, valid provenance and bounded ledgers passes (54.438382ms)
+✔ read/read, read/write, write/write and disjoint evidence footprints are decoded from SDK XDR (24.776845ms)
+✔ returns must match for equivalent calls independent of footprint differences (10.270628ms)
+✔ malformed XDR, malformed response, and RPC failure fail closed as UNKNOWN (16.757678ms)
+✔ network/request provenance mismatch, missing or extra samples and ledger drift fail closed (41.320596ms)
+✔ ratio threshold equality is exact at one tenth over ten possible pairs (28.817424ms)
+✔ thresholds block only on strict exceed; equality passes (24.62986ms)
+✔ compiled CLI emits report JSON, exit codes, rejects invalid input and does not overwrite (8617.374692ms)
+✔ capture preserves raw responses and interleaves matching calls with one source sequence (73.642911ms)
+✔ sample timestamps cannot postdate completed evidence (9.600321ms)
+✔ capture records every transport failure, and the resulting evidence can never pass (7.582466ms)
+✔ capture preserves RPC simulation error responses without manufacturing footprints (7.062623ms)
+✔ capture rejects a non-testnet endpoint before accessing any account (1.557323ms)
+✔ capture preflight account failures reject rather than create plausible successful evidence (0.771919ms)
+✔ malformed optional RPC event/auth/state XDR and parsed-object masquerading fail closed (13.85462ms)
+✔ contradictory fee metadata cannot produce a successful estimate (6.88502ms)
+✔ restore preambles and missing success fields are UNKNOWN, even if other samples succeed (7.309665ms)
+✔ capture timestamps must be unambiguous canonical UTC instants (3.417015ms)
+✔ typed arguments round-trip without integer precision loss at supported boundaries (107.845929ms)
+✔ invalid argument types, bounds and lossy u64 numbers are rejected (0.697081ms)
+✔ manifest requires explicit bounded policy, unique calls and testnet-only provenance (26.681658ms)
+✔ writer-indexed analysis matches a naive pairwise oracle over 300 deterministic mixed workloads (375.671307ms)
+✔ all-read workloads have no pairs or hot keys, and a mixed RO/RW key counts as a write (1.626477ms)
+✔ a mutated copy varying only host wall-clock timing matches the same receipt non-timing data (37.182172ms)
+✔ receipt comparison still rejects changed hashes, envelopes, results, state changes and return values (22.781861ms)
+✔ the timing exception cannot hide other diagnostic values or malformed metadata (32.659132ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11350.600352
+
+
+Exit: 0; error: none
+
+$ npm run demo
+
+> parallelscope@0.1.0 demo
+> tsx src/cli.ts replay evidence/testnet-2027-01-01/testnet.json
+
+ParallelScope PASS
+Declared contract-footprint contention estimate; not validator scheduling, throughput or measured performance.
+
+baseline: 9/10 pairs (90.00%); ledgers 6554109–6554109
+     1  2  3  4  5
+  1  -  X  X  X  X  alice-write-1
+  2  X  -  X  X  X  bob-write
+  3  X  X  -  X  X  alice-write-2
+  4  X  X  X  -  .  alice-read
+  5  X  X  X  .  -  bob-read
+X = shared key with a writer; . = no conflict; - = same call
+  alice-write-1 × bob-write: 1 shared conflicting key(s)
+  alice-write-1 × alice-write-2: 1 shared conflicting key(s)
+  alice-write-1 × alice-read: 1 shared conflicting key(s)
+  alice-write-1 × bob-read: 1 shared conflicting key(s)
+  bob-write × alice-write-2: 1 shared conflicting key(s)
+  bob-write × alice-read: 1 shared conflicting key(s)
+  bob-write × bob-read: 1 shared conflicting key(s)
+  alice-write-2 × alice-read: 1 shared conflicting key(s)
+  alice-write-2 × bob-read: 1 shared conflicting key(s)
+  Hot key (9 pairs) contractData/persistent/key:AAAAEAAAAAEAAAABAAAADwAAAAhDb3VudGVycw==
+    AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB
+  alice-write-1: instructions=483526 diskReadBytes=0 writeBytes=136 minResourceFee=7821 stroops
+  bob-write: instructions=483526 diskReadBytes=0 writeBytes=136 minResourceFee=7821 stroops
+  alice-write-2: instructions=483526 diskReadBytes=0 writeBytes=136 minResourceFee=7821 stroops
+  alice-read: instructions=447524 diskReadBytes=0 writeBytes=0 minResourceFee=6484 stroops
+  bob-read: instructions=447524 diskReadBytes=0 writeBytes=0 minResourceFee=6484 stroops
+
+candidate: 4/10 pairs (40.00%); ledgers 6554109–6554109
+     1  2  3  4  5
+  1  -  .  X  X  .  alice-write-1
+  2  .  -  .  .  X  bob-write
+  3  X  .  -  X  .  alice-write-2
+  4  X  .  X  -  .  alice-read
+  5  .  X  .  .  -  bob-read
+X = shared key with a writer; . = no conflict; - = same call
+  alice-write-1 × alice-write-2: 1 shared conflicting key(s)
+  alice-write-1 × alice-read: 1 shared conflicting key(s)
+  bob-write × bob-read: 1 shared conflicting key(s)
+  alice-write-2 × alice-read: 1 shared conflicting key(s)
+  Hot key (3 pairs) contractData/persistent/key:AAAAEAAAAAEAAAACAAAADwAAAAdDb3VudGVyAAAAAAMAAAAB
+    AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAQAAAAE=
+  Hot key (1 pairs) contractData/persistent/key:AAAAEAAAAAEAAAACAAAADwAAAAdDb3VudGVyAAAAAAMAAAAC
+    AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAgAAAAE=
+  alice-write-1: instructions=443601 diskReadBytes=0 writeBytes=104 minResourceFee=7813 stroops
+  bob-write: instructions=443601 diskReadBytes=0 writeBytes=104 minResourceFee=7813 stroops
+  alice-write-2: instructions=443601 diskReadBytes=0 writeBytes=104 minResourceFee=7813 stroops
+  alice-read: instructions=413651 diskReadBytes=0 writeBytes=0 minResourceFee=6491 stroops
+  bob-read: instructions=413651 diskReadBytes=0 writeBytes=0 minResourceFee=6491 stroops
+
+Candidate − baseline: pairs=-5, ratio=-0.500000, instructions=-187521, diskReadBytes=0, writeBytes=-96, minResourceFee=-10 stroops (sums of independent simulation estimates)
+
+
+Exit: 0; error: none
+
+$ npm run verify:evidence
+
+> parallelscope@0.1.0 verify:evidence
+> tsx scripts/verify-evidence.ts
+
+PASS: 11 checksums, 20 receipt hashes/results/metadata, deployment IDs/Wasm, 8 parity steps, forward PASS and reverse BLOCKED. Offline consistency checks are not signed RPC attestations.
+
+
+Exit: 0; error: none
+
+$ cargo test --locked --manifest-path contracts/Cargo.toml
+
+running 2 tests
+test tests::missing_reads_do_not_create_storage_and_max_value_does_not_wrap ... ok
+test tests::both_layouts_have_identical_counter_by_user_behavior ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 1 test
+test tests::missing_reads_do_not_create_storage_and_max_value_does_not_wrap ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+   Compiling proc-macro2 v1.0.113
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling version_check v0.9.5
+   Compiling cfg-if v1.0.5
+   Compiling serde_core v1.0.230
+   Compiling typenum v1.20.1
+   Compiling serde v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.158
+   Compiling syn v2.0.119
+   Compiling syn v3.0.15
+   Compiling itoa v1.0.19
+   Compiling memchr v2.8.4
+   Compiling generic-array v0.14.9
+   Compiling subtle v2.6.1
+   Compiling libc v0.2.192
+   Compiling const-oid v0.9.6
+   Compiling autocfg v1.5.2
+   Compiling strsim v0.11.1
+   Compiling ident_case v1.0.1
+   Compiling semver v1.0.28
+   Compiling getrandom v0.2.17
+   Compiling rand_core v0.6.4
+   Compiling num-traits v0.2.19
+   Compiling zerocopy v0.8.66
+   Compiling cpufeatures v0.2.17
+   Compiling darling_core v0.24.1
+   Compiling serde_derive v1.0.230
+   Compiling zeroize_derive v1.5.0
+   Compiling zeroize v1.9.2
+   Compiling crypto-common v0.1.6
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling syn v1.0.109
+   Compiling darling_macro v0.24.1
+   Compiling schemars v0.8.22
+   Compiling darling v0.24.1
+   Compiling dyn-clone v1.0.20
+   Compiling serde_with_macros v3.25.0
+   Compiling paste v1.0.15
+   Compiling crate-git-revision v0.0.6
+   Compiling stellar-strkey v0.0.13
+   Compiling data-encoding v2.12.0
+   Compiling hex v0.4.3
+   Compiling ppv-lite86 v0.2.21
+   Compiling rustc_version v0.4.1
+   Compiling rand_chacha v0.3.1
+   Compiling stellar-xdr v25.0.0
+   Compiling num-integer v0.1.47
+   Compiling cfg_eval v0.1.2
+   Compiling ethnum v1.5.3
+   Compiling escape-bytes v0.1.1
+   Compiling num-bigint v0.4.8
+   Compiling sha2 v0.10.9
+   Compiling rand v0.8.8
+   Compiling serde_with v3.25.0
+   Compiling ahash v0.8.17
+   Compiling ark-std v0.4.0
+   Compiling der v0.7.10
+   Compiling ark-serialize-derive v0.4.2
+   Compiling ff v0.13.1
+   Compiling once_cell v1.21.4
+   Compiling equivalent v1.0.3
+   Compiling hashbrown v0.17.2
+   Compiling either v1.19.0
+   Compiling base16ct v0.2.0
+   Compiling sec1 v0.7.3
+   Compiling itertools v0.10.5
+   Compiling indexmap v2.15.0
+   Compiling ark-serialize v0.4.2
+   Compiling group v0.13.0
+   Compiling ark-ff-macros v0.4.2
+   Compiling derivative v2.2.0
+   Compiling ark-ff-asm v0.4.2
+   Compiling signature v2.2.0
+   Compiling crypto-bigint v0.5.5
+   Compiling libm v0.2.16
+   Compiling base64 v0.22.1
+   Compiling hashbrown v0.13.2
+   Compiling ark-ff v0.4.2
+   Compiling wasmparser v0.116.1
+   Compiling elliptic-curve v0.13.8
+   Compiling hmac v0.12.1
+   Compiling hybrid-array v0.4.16
+   Compiling thiserror v1.0.69
+   Compiling rfc6979 v0.4.0
+   Compiling curve25519-dalek v4.1.4
+   Compiling num-derive v0.4.2
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling ark-poly v0.4.2
+   Compiling thiserror-impl v1.0.69
+   Compiling derive_arbitrary v1.3.2
+   Compiling downcast-rs v1.2.1
+   Compiling cpufeatures v0.3.2
+   Compiling static_assertions v1.1.0
+   Compiling indexmap-nostd v0.4.0
+   Compiling arbitrary v1.3.2
+   Compiling wasmparser-nostd v0.100.2
+   Compiling wasmi_core v0.13.0
+   Compiling ark-ec v0.4.2
+   Compiling ecdsa v0.16.9
+   Compiling block-buffer v0.12.3
+   Compiling crypto-common v0.2.2
+   Compiling curve25519-dalek v5.1.1
+   Compiling soroban-env-common v25.2.2
+   Compiling wasmi_arena v0.4.1
+   Compiling fnv v1.0.7
+   Compiling smallvec v1.16.8
+   Compiling spin v0.9.9
+   Compiling prettyplease v0.2.37
+   Compiling soroban-wasmi v0.31.1-soroban.20.0.1
+   Compiling darling_core v0.20.11
+   Compiling digest v0.11.3
+   Compiling primeorder v0.13.6
+   Compiling ed25519 v2.2.3
+   Compiling keccak v0.1.6
+   Compiling soroban-env-host v25.2.2
+   Compiling byteorder v1.5.1
+   Compiling heapless v0.8.0
+   Compiling hash32 v0.3.1
+   Compiling ed25519-dalek v2.2.0
+   Compiling sha3 v0.10.9
+   Compiling p256 v0.13.2
+   Compiling darling_macro v0.20.11
+   Compiling ark-bls12-381 v0.4.0
+   Compiling ark-bn254 v0.4.0
+   Compiling soroban-spec v25.3.2
+   Compiling k256 v0.13.4
+   Compiling soroban-builtin-sdk-macros v25.2.2
+   Compiling stellar-strkey v0.0.16
+   Compiling soroban-env-macros v25.2.2
+   Compiling stable_deref_trait v1.2.1
+   Compiling dtor-proc-macro v0.0.6
+   Compiling hex-literal v0.4.1
+   Compiling dtor v0.1.1
+   Compiling soroban-spec-rust v25.3.2
+   Compiling darling v0.20.11
+   Compiling soroban-sdk v25.3.2
+   Compiling macro-string v0.1.4
+   Compiling heck v0.5.0
+   Compiling ctor-proc-macro v0.0.6
+   Compiling ctor v0.5.0
+   Compiling bytes-lit v0.0.5
+   Compiling visibility v0.1.1
+   Compiling soroban-sdk-macros v25.3.2
+   Compiling soroban-ledger-snapshot v25.3.2
+   Compiling counter-candidate v0.1.0 (/tmp/parallelscope-fresh-3qyOMI/source/contracts/candidate)
+   Compiling counter-baseline v0.1.0 (/tmp/parallelscope-fresh-3qyOMI/source/contracts/baseline)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2m 22s
+     Running unittests src/lib.rs (contracts/target/debug/deps/counter_baseline-e998ab88feb9aeca)
+     Running unittests src/lib.rs (contracts/target/debug/deps/counter_candidate-0744748e6997c3ff)
+   Doc-tests counter_baseline
+   Doc-tests counter_candidate
+
+Exit: 0; error: none
+
+$ cargo build --locked --manifest-path contracts/Cargo.toml --target wasm32v1-none --release
+
+   Compiling proc-macro2 v1.0.113
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.230
+   Compiling serde_json v1.0.158
+   Compiling itoa v1.0.19
+   Compiling memchr v2.8.4
+   Compiling strsim v0.11.1
+   Compiling ident_case v1.0.1
+   Compiling version_check v0.9.5
+   Compiling syn v3.0.15
+   Compiling syn v2.0.119
+   Compiling generic-array v0.14.9
+   Compiling typenum v1.20.1
+   Compiling autocfg v1.5.2
+   Compiling schemars v0.8.22
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.6
+   Compiling dyn-clone v1.0.20
+   Compiling digest v0.10.7
+   Compiling cfg-if v1.0.5
+   Compiling data-encoding v2.12.0
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling ethnum v1.5.3
+   Compiling darling_core v0.24.1
+   Compiling escape-bytes v0.1.1
+   Compiling num-traits v0.2.19
+   Compiling semver v1.0.28
+   Compiling either v1.19.0
+   Compiling itertools v0.10.5
+   Compiling serde_derive v1.0.230
+   Compiling cfg_eval v0.1.2
+   Compiling thiserror v1.0.69
+   Compiling hashbrown v0.17.2
+   Compiling equivalent v1.0.3
+   Compiling thiserror-impl v1.0.69
+   Compiling indexmap v2.15.0
+   Compiling darling_macro v0.24.1
+   Compiling darling v0.24.1
+   Compiling serde_with_macros v3.25.0
+   Compiling num-derive v0.4.2
+   Compiling fnv v1.0.7
+   Compiling prettyplease v0.2.37
+   Compiling darling_core v0.20.11
+   Compiling wasmparser v0.116.1
+   Compiling heapless v0.8.0
+   Compiling base64 v0.22.1
+   Compiling byteorder v1.5.1
+   Compiling crate-git-revision v0.0.6
+   Compiling stellar-strkey v0.0.13
+   Compiling stellar-xdr v25.0.0
+   Compiling hex v0.4.3
+   Compiling soroban-env-common v25.2.2
+   Compiling serde_with v3.25.0
+   Compiling darling_macro v0.20.11
+   Compiling stellar-strkey v0.0.16
+   Compiling hash32 v0.3.1
+   Compiling num-integer v0.1.47
+   Compiling rustc_version v0.4.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling static_assertions v1.1.0
+   Compiling soroban-sdk v25.3.2
+   Compiling num-bigint v0.4.8
+   Compiling darling v0.20.11
+   Compiling macro-string v0.1.4
+   Compiling heck v0.5.0
+   Compiling bytes-lit v0.0.5
+   Compiling visibility v0.1.1
+   Compiling soroban-spec v25.3.2
+   Compiling soroban-spec-rust v25.3.2
+   Compiling soroban-env-macros v25.2.2
+   Compiling soroban-env-guest v25.2.2
+   Compiling soroban-sdk-macros v25.3.2
+   Compiling counter-baseline v0.1.0 (/tmp/parallelscope-fresh-3qyOMI/source/contracts/baseline)
+   Compiling counter-candidate v0.1.0 (/tmp/parallelscope-fresh-3qyOMI/source/contracts/candidate)
+    Finished `release` profile [optimized] target(s) in 1m 06s
+
+Exit: 0; error: none
+baseline: clean-build Wasm matches deployed hash 15cb0cc21b89ec625088b5b805e73d85b8f2ee4169b4e39e512dd944b9aaf2e5
+candidate: clean-build Wasm matches deployed hash 9874b9835c34fa6a0c0af635364b460e3a59591494e98ad0e0098059d2e61e36

@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "verdict": "PASS",
+  "exitCode": 0,
+  "scope": "Declared contract-footprint contention estimate; not validator scheduling, throughput or measured performance.",
+  "reasons": [],
+  "baseline": {
+    "callCount": 5,
+    "possiblePairs": 10,
+    "conflictCount": 9,
+    "conflictRatio": 0.9,
+    "pairs": [
+      {
+        "calls": [
+          "alice-write-1",
+          "bob-write"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "alice-write-1",
+          "alice-write-2"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "alice-write-1",
+          "alice-read"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "alice-write-1",
+          "bob-read"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "bob-write",
+          "alice-write-2"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "bob-write",
+          "alice-read"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "bob-write",
+          "bob-read"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "alice-write-2",
+          "alice-read"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      },
+      {
+        "calls": [
+          "alice-write-2",
+          "bob-read"
+        ],
+        "keys": [
+          "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB"
+        ]
+      }
+    ],
+    "hotKeys": [
+      {
+        "key": "AAAABgAAAAGbi2xuI18y8tGhgFop0P8XmT6DLg3LjE2CCCEJ9PyL0QAAABAAAAABAAAAAQAAAA8AAAAIQ291bnRlcnMAAAAB",
+        "readers": [
+          "alice-read",
+          "bob-read"
+        ],
+        "writers": [
+          "alice-write-1",
+          "bob-write",
+          "alice-write-2"
+        ],
+        "conflictPairs": 9,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAABAAAADwAAAAhDb3VudGVycw=="
+      }
+    ],
+    "resources": [
+      {
+        "callId": "alice-write-1",
+        "instructions": 483526,
+        "diskReadBytes": 0,
+        "writeBytes": 136,
+        "minResourceFee": "7821"
+      },
+      {
+        "callId": "bob-write",
+        "instructions": 483526,
+        "diskReadBytes": 0,
+        "writeBytes": 136,
+        "minResourceFee": "7821"
+      },
+      {
+        "callId": "alice-write-2",
+        "instructions": 483526,
+        "diskReadBytes": 0,
+        "writeBytes": 136,
+        "minResourceFee": "7821"
+      },
+      {
+        "callId": "alice-read",
+        "instructions": 447524,
+        "diskReadBytes": 0,
+        "writeBytes": 0,
+        "minResourceFee": "6484"
+      },
+      {
+        "callId": "bob-read",
+        "instructions": 447524,
+        "diskReadBytes": 0,
+        "writeBytes": 0,
+        "minResourceFee": "6484"
+      }
+    ],
+    "ledgerRange": [
+      6554109,
+      6554109
+    ]
+  },
+  "candidate": {
+    "callCount": 5,
+    "possiblePairs": 10,
+    "conflictCount": 4,
+    "conflictRatio": 0.4,
+    "pairs": [
+      {
+        "calls": [
+          "alice-write-1",
+          "alice-write-2"
+        ],
+        "keys": [
+          "AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAQAAAAE="
+        ]
+      },
+      {
+        "calls": [
+          "alice-write-1",
+          "alice-read"
+        ],
+        "keys": [
+          "AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAQAAAAE="
+        ]
+      },
+      {
+        "calls": [
+          "bob-write",
+          "bob-read"
+        ],
+        "keys": [
+          "AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAgAAAAE="
+        ]
+      },
+      {
+        "calls": [
+          "alice-write-2",
+          "alice-read"
+        ],
+        "keys": [
+          "AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAQAAAAE="
+        ]
+      }
+    ],
+    "hotKeys": [
+      {
+        "key": "AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAQAAAAE=",
+        "readers": [
+          "alice-read"
+        ],
+        "writers": [
+          "alice-write-1",
+          "alice-write-2"
+        ],
+        "conflictPairs": 3,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAACAAAADwAAAAdDb3VudGVyAAAAAAMAAAAB"
+      },
+      {
+        "key": "AAAABgAAAAEdv6leu5uO3TwmROZQ24tQCP4FAC+64Pk0qUONeVJHQAAAABAAAAABAAAAAgAAAA8AAAAHQ291bnRlcgAAAAADAAAAAgAAAAE=",
+        "readers": [
+          "bob-read"
+        ],
+        "writers": [
+          "bob-write"
+        ],
+        "conflictPairs": 1,
+        "description": "contractData/persistent/key:AAAAEAAAAAEAAAACAAAADwAAAAdDb3VudGVyAAAAAAMAAAAC"
+      }
+    ],
+    "resources": [
+      {
+        "callId": "alice-write-1",
+        "instructions": 443601,
+        "diskReadBytes": 0,
+        "writeBytes": 104,
+        "minResourceFee": "7813"
+      },
+      {
+        "callId": "bob-write",
+        "instructions": 443601,
+        "diskReadBytes": 0,
+        "writeBytes": 104,
+        "minResourceFee": "7813"
+      },
+      {
+        "callId": "alice-write-2",
+        "instructions": 443601,
+        "diskReadBytes": 0,
+        "writeBytes": 104,
+        "minResourceFee": "7813"
+      },
+      {
+        "callId": "alice-read",
+        "instructions": 413651,
+        "diskReadBytes": 0,
+        "writeBytes": 0,
+        "minResourceFee": "6491"
+      },
+      {
+        "callId": "bob-read",
+        "instructions": 413651,
+        "diskReadBytes": 0,
+        "writeBytes": 0,
+        "minResourceFee": "6491"
+      }
+    ],
+    "ledgerRange": [
+      6554109,
+      6554109
+    ]
+  },
+  "delta": {
+    "conflictCount": -5,
+    "conflictRatio": -0.5,
+    "instructions": -187521,
+    "diskReadBytes": 0,
+    "writeBytes": -96,
+    "minResourceFee": "-10"
+  }
+}

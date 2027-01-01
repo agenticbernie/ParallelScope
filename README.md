@@ -124,7 +124,7 @@ npm run verify:fresh            # isolated source copy, npm ci, checks, demo, Ru
 
 See [docs/STATUS.md](docs/STATUS.md) for the original counter acceptance checkpoint and [the token case study](docs/TOKEN_CASE_STUDY.md#verification-checkpoint) for the latest verification. The original evidence directory contains deployment IDs, upload/deployment/counter transaction hashes, raw receipts, eight live stateful parity steps, raw simulation captures, a reversed comparison and checksums. Synthetic evidence exists only in unit-test helpers and is never represented as live network evidence.
 
-Git now contains a committed baseline. The token case-study changes remain uncommitted and have not been pushed or submitted. The earlier fresh-copy validation excluded dependency and build output directories and required no existing wallet/configuration; it was not a literal Git-clone verification.
+The token case study is committed and public in [`40dac6a`](https://github.com/agenticbernie/ParallelScope/commit/40dac6a2074e2c91909e8e281de25931486a80fc). Fresh-clone verification from the public GitHub repository at that commit passed on 2027-01-01: `npm ci`, `npm run check` (build, strict typecheck and **38/38 tests**), `npm run verify:evidence` and `npm run verify:token`. This was a literal `git clone`, separate from the earlier source-copy validation.
 
 ## License and AI contribution
 

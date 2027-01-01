@@ -68,7 +68,7 @@ Rust tests additionally cover insufficient funds, underfunded self-transfer, che
 
 The final full check passed: TypeScript build and strict typecheck, **38 Node tests**, **14 Rust tests**, the locked release Wasm workspace build, both original/token evidence verifiers, and `npm audit` with zero vulnerabilities. All four rebuilt Wasm hashes match their recorded deployments, including the unchanged original counter contracts. A deliverable scan found no valid Stellar secret seeds.
 
-New token Rust sources pass `rustfmt --check`; pre-existing formatting differences in the original counter sources were left untouched. No case-study changes were committed or pushed.
+New token Rust sources pass `rustfmt --check`; pre-existing formatting differences in the original counter sources were left untouched. The case study is committed and public in [`40dac6a`](https://github.com/agenticbernie/ParallelScope/commit/40dac6a2074e2c91909e8e281de25931486a80fc). On 2027-01-01, a fresh `git clone` from the public GitHub repository at that commit passed `npm ci`, `npm run check` (build, strict typecheck and **38/38 tests**), `npm run verify:evidence` and `npm run verify:token`.
 
 ## Reproduce and inspect
 
